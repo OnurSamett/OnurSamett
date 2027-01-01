@@ -10,11 +10,17 @@ Information Systems Engineering student · Building AI developer tools and pract
 
 ### Selected Work
 
-| Project | What it is | Link |
-| :--- | :--- | :--- |
-| **Tokenwise Studio** | Desktop AI developer tools | [Explore the repository](https://github.com/OnurSamett/tokenwise-studio) |
-| **Tokenwise** | Skill for AI-assisted workflows | [Explore the repository](https://github.com/OnurSamett/tokenwise) |
-| **NolienLabs** | Websites & workflow automation for small businesses | [Visit NolienLabs](https://nolienlabs.com) |
+<p align="center">
+  <a href="https://github.com/OnurSamett/tokenwise-studio"><img src="./assets/projects/studio.gif" width="100%" alt="Tokenwise Studio — open-source desktop AI developer workspace with real interface and agent team previews." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/OnurSamett/tokenwise"><img src="./assets/projects/tokenwise.gif" width="100%" alt="Tokenwise — open-source model routing and reasoning effort skill, with a real routing example." /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/OnurSamett/Yaren"><img src="./assets/projects/yaren.gif" width="100%" alt="Yaren — Turkish voice-first Android assistant co-built at the Meta and YTÜ Startup House hackathon." /></a>
+</p>
+
+**[NolienLabs](https://nolienlabs.com)** · Websites & workflow automation for small businesses.
 
 ---
 

@@ -23,12 +23,14 @@ jobs:
           sudo apt-get install -y fonts-dejavu-core
           python -m pip install "Pillow>=11,<14"
       - name: Render public GitHub activity and Ankara weather
-        run: python scripts/studio_render.py
+        run: |
+          python scripts/studio_render.py
+          python scripts/project_cards.py
       - name: Commit image updates
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/studio/studio.gif assets/studio/studio-data.json
+          git add assets/studio/studio.gif assets/studio/studio-data.json assets/projects/*.gif
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh pixel studio"
             git push
