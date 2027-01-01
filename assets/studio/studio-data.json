@@ -1,0 +1,103 @@
+{
+  "weather": {
+    "temp": -2,
+    "code": 1,
+    "day": false,
+    "time": "2027-01-01T03:30"
+  },
+  "commits": [
+    {
+      "repo": "tokenwise",
+      "message": "Remove unused images",
+      "sha": "c55c9e2"
+    },
+    {
+      "repo": "tokenwise-studio",
+      "message": "Preview task-aware model suggestions with Studio screenshots",
+      "sha": "99b3aad"
+    },
+    {
+      "repo": "tokenwise-studio",
+      "message": "Remove unused images",
+      "sha": "601232f"
+    },
+    {
+      "repo": "tokenwise-studio",
+      "message": "Release Studio 0.11.0 with project teams, model guidance and visual editing",
+      "sha": "fa221ae"
+    },
+    {
+      "repo": "tokenwise",
+      "message": "Preview task-aware model suggestions with Studio screenshots",
+      "sha": "738c485"
+    },
+    {
+      "repo": "tokenwise",
+      "message": "Refresh README artwork and walk through a filter regression in Orbit",
+      "sha": "4aa48b1"
+    },
+    {
+      "repo": "tokenwise-studio",
+      "message": "Refresh README artwork and walk through a filter regression in Orbit",
+      "sha": "78c5359"
+    },
+    {
+      "repo": "real-estate-property-management-",
+      "message": "kira düşürme eklendi",
+      "sha": "f57692b"
+    }
+  ],
+  "languages": [
+    "Python",
+    "JavaScript",
+    "HTML"
+  ],
+  "repo_count": 7,
+  "updated": "01 Jan 00:37 UTC",
+  "preview": false,
+  "repos": {
+    "crypto-analysis": {
+      "description": "OKX için kurallı (LLM'siz) karar sistemi: backtest, paper trading, ön kayıtlı deney protokolü",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0
+    },
+    "Meta-x-YTU-Startup-House-Hackathon": {
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0
+    },
+    "real-estate-property-management-group-8": {
+      "description": "CMPE341 Group 8 - Real Estate Property Management System (Flask + PostgreSQL + Docker)",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0
+    },
+    "story-shorts-skill": {
+      "description": "Claude Code skill for faceless animated story shorts (Codex images, ElevenLabs voice, ffmpeg montage)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0
+    },
+    "tokenwise": {
+      "description": "Open-source skill for Claude Code, Codex CLI and Gemini CLI that helps route coding tasks to suitable models and reasoning effort.",
+      "language": "JavaScript",
+      "stars": 2,
+      "forks": 0
+    },
+    "tokenwise-studio": {
+      "description": "Open-source AI coding agent workspace for Claude, Codex and Gemini. Coordinate workers, review Git worktree changes and track usage.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0
+    },
+    "Yaren": {
+      "description": "Türkçe Android asistanı. Kotlin uygulaması ve OpenRouter üzerinden Meta Muse Glimmer kullanan Python sunucusu.",
+      "language": null,
+      "stars": 1,
+      "forks": 0
+    }
+  },
+  "github_updated": "01 Jan 00:37 UTC"
+}
